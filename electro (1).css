@@ -1,0 +1,55 @@
+body{
+margin: 0;
+font-family: "Poppins", sans-serif;
+background: #0f0f0f;
+color: #fff;
+}
+
+
+.hero  {
+text-align: center;
+padding: 80px 20px;
+color: #ffffff;
+background: url(img/electro.jpg);
+font-size: 50px;
+}
+
+.hero  h1{
+  color: #ffffff;
+}
+.hero p{
+  color: #ffffff;
+}
+
+.descripcion, .detalles {
+max-width: 800px;
+margin: 40px auto;
+padding: 20px;
+background: #1a1a1a;
+border-radius: 12px;
+box-shadow: 0 0 20px rgba(255, 120, 80, 0.2);
+}
+
+
+.descripcion h2, .detalles h2 {
+color: #ff7f50;
+}
+
+
+.detalles ul li {
+margin: 10px 0;
+padding-left: 10px;
+border-left: 3px solid #ff7f50;
+}
+
+
+.pie {
+text-align: center;
+padding: 20px;
+background: #111;
+margin-top: 40px;
+color: #ccc;
+}
+#detalles{
+  color: white;
+}
